@@ -1,0 +1,978 @@
+{
+  "title": "TOEIC Part 2 \u2014 Listen \u2022 Identify \u2022 Respond",
+  "tests": [
+    {
+      "id": 1,
+      "questions": [
+        {
+          "number": 7,
+          "full": "/audio/full/T01-Q07.mp3",
+          "questionOnly": "/audio/questions/T01-Q07.mp3"
+        },
+        {
+          "number": 8,
+          "full": "/audio/full/T01-Q08.mp3",
+          "questionOnly": "/audio/questions/T01-Q08.mp3"
+        },
+        {
+          "number": 9,
+          "full": "/audio/full/T01-Q09.mp3",
+          "questionOnly": "/audio/questions/T01-Q09.mp3"
+        },
+        {
+          "number": 10,
+          "full": "/audio/full/T01-Q10.mp3",
+          "questionOnly": "/audio/questions/T01-Q10.mp3"
+        },
+        {
+          "number": 11,
+          "full": "/audio/full/T01-Q11.mp3",
+          "questionOnly": "/audio/questions/T01-Q11.mp3"
+        },
+        {
+          "number": 12,
+          "full": "/audio/full/T01-Q12.mp3",
+          "questionOnly": "/audio/questions/T01-Q12.mp3"
+        },
+        {
+          "number": 13,
+          "full": "/audio/full/T01-Q13.mp3",
+          "questionOnly": "/audio/questions/T01-Q13.mp3"
+        },
+        {
+          "number": 14,
+          "full": "/audio/full/T01-Q14.mp3",
+          "questionOnly": "/audio/questions/T01-Q14.mp3"
+        },
+        {
+          "number": 15,
+          "full": "/audio/full/T01-Q15.mp3",
+          "questionOnly": "/audio/questions/T01-Q15.mp3"
+        },
+        {
+          "number": 16,
+          "full": "/audio/full/T01-Q16.mp3",
+          "questionOnly": "/audio/questions/T01-Q16.mp3"
+        },
+        {
+          "number": 17,
+          "full": "/audio/full/T01-Q17.mp3",
+          "questionOnly": "/audio/questions/T01-Q17.mp3"
+        },
+        {
+          "number": 18,
+          "full": "/audio/full/T01-Q18.mp3",
+          "questionOnly": "/audio/questions/T01-Q18.mp3"
+        },
+        {
+          "number": 19,
+          "full": "/audio/full/T01-Q19.mp3",
+          "questionOnly": "/audio/questions/T01-Q19.mp3"
+        },
+        {
+          "number": 20,
+          "full": "/audio/full/T01-Q20.mp3",
+          "questionOnly": "/audio/questions/T01-Q20.mp3"
+        },
+        {
+          "number": 21,
+          "full": "/audio/full/T01-Q21.mp3",
+          "questionOnly": "/audio/questions/T01-Q21.mp3"
+        },
+        {
+          "number": 22,
+          "full": "/audio/full/T01-Q22.mp3",
+          "questionOnly": "/audio/questions/T01-Q22.mp3"
+        },
+        {
+          "number": 23,
+          "full": "/audio/full/T01-Q23.mp3",
+          "questionOnly": "/audio/questions/T01-Q23.mp3"
+        },
+        {
+          "number": 24,
+          "full": "/audio/full/T01-Q24.mp3",
+          "questionOnly": "/audio/questions/T01-Q24.mp3"
+        },
+        {
+          "number": 25,
+          "full": "/audio/full/T01-Q25.mp3",
+          "questionOnly": "/audio/questions/T01-Q25.mp3"
+        },
+        {
+          "number": 26,
+          "full": "/audio/full/T01-Q26.mp3",
+          "questionOnly": "/audio/questions/T01-Q26.mp3"
+        },
+        {
+          "number": 27,
+          "full": "/audio/full/T01-Q27.mp3",
+          "questionOnly": "/audio/questions/T01-Q27.mp3"
+        },
+        {
+          "number": 28,
+          "full": "/audio/full/T01-Q28.mp3",
+          "questionOnly": "/audio/questions/T01-Q28.mp3"
+        },
+        {
+          "number": 29,
+          "full": "/audio/full/T01-Q29.mp3",
+          "questionOnly": "/audio/questions/T01-Q29.mp3"
+        },
+        {
+          "number": 30,
+          "full": "/audio/full/T01-Q30.mp3",
+          "questionOnly": "/audio/questions/T01-Q30.mp3"
+        },
+        {
+          "number": 31,
+          "full": "/audio/full/T01-Q31.mp3",
+          "questionOnly": "/audio/questions/T01-Q31.mp3"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "questions": [
+        {
+          "number": 7,
+          "full": "/audio/full/T02-Q07.mp3",
+          "questionOnly": "/audio/questions/T02-Q07.mp3"
+        },
+        {
+          "number": 8,
+          "full": "/audio/full/T02-Q08.mp3",
+          "questionOnly": "/audio/questions/T02-Q08.mp3"
+        },
+        {
+          "number": 9,
+          "full": "/audio/full/T02-Q09.mp3",
+          "questionOnly": "/audio/questions/T02-Q09.mp3"
+        },
+        {
+          "number": 10,
+          "full": "/audio/full/T02-Q10.mp3",
+          "questionOnly": "/audio/questions/T02-Q10.mp3"
+        },
+        {
+          "number": 11,
+          "full": "/audio/full/T02-Q11.mp3",
+          "questionOnly": "/audio/questions/T02-Q11.mp3"
+        },
+        {
+          "number": 12,
+          "full": "/audio/full/T02-Q12.mp3",
+          "questionOnly": "/audio/questions/T02-Q12.mp3"
+        },
+        {
+          "number": 13,
+          "full": "/audio/full/T02-Q13.mp3",
+          "questionOnly": "/audio/questions/T02-Q13.mp3"
+        },
+        {
+          "number": 14,
+          "full": "/audio/full/T02-Q14.mp3",
+          "questionOnly": "/audio/questions/T02-Q14.mp3"
+        },
+        {
+          "number": 15,
+          "full": "/audio/full/T02-Q15.mp3",
+          "questionOnly": "/audio/questions/T02-Q15.mp3"
+        },
+        {
+          "number": 16,
+          "full": "/audio/full/T02-Q16.mp3",
+          "questionOnly": "/audio/questions/T02-Q16.mp3"
+        },
+        {
+          "number": 17,
+          "full": "/audio/full/T02-Q17.mp3",
+          "questionOnly": "/audio/questions/T02-Q17.mp3"
+        },
+        {
+          "number": 18,
+          "full": "/audio/full/T02-Q18.mp3",
+          "questionOnly": "/audio/questions/T02-Q18.mp3"
+        },
+        {
+          "number": 19,
+          "full": "/audio/full/T02-Q19.mp3",
+          "questionOnly": "/audio/questions/T02-Q19.mp3"
+        },
+        {
+          "number": 20,
+          "full": "/audio/full/T02-Q20.mp3",
+          "questionOnly": "/audio/questions/T02-Q20.mp3"
+        },
+        {
+          "number": 21,
+          "full": "/audio/full/T02-Q21.mp3",
+          "questionOnly": "/audio/questions/T02-Q21.mp3"
+        },
+        {
+          "number": 22,
+          "full": "/audio/full/T02-Q22.mp3",
+          "questionOnly": "/audio/questions/T02-Q22.mp3"
+        },
+        {
+          "number": 23,
+          "full": "/audio/full/T02-Q23.mp3",
+          "questionOnly": "/audio/questions/T02-Q23.mp3"
+        },
+        {
+          "number": 24,
+          "full": "/audio/full/T02-Q24.mp3",
+          "questionOnly": "/audio/questions/T02-Q24.mp3"
+        },
+        {
+          "number": 25,
+          "full": "/audio/full/T02-Q25.mp3",
+          "questionOnly": "/audio/questions/T02-Q25.mp3"
+        },
+        {
+          "number": 26,
+          "full": "/audio/full/T02-Q26.mp3",
+          "questionOnly": "/audio/questions/T02-Q26.mp3"
+        },
+        {
+          "number": 27,
+          "full": "/audio/full/T02-Q27.mp3",
+          "questionOnly": "/audio/questions/T02-Q27.mp3"
+        },
+        {
+          "number": 28,
+          "full": "/audio/full/T02-Q28.mp3",
+          "questionOnly": "/audio/questions/T02-Q28.mp3"
+        },
+        {
+          "number": 29,
+          "full": "/audio/full/T02-Q29.mp3",
+          "questionOnly": "/audio/questions/T02-Q29.mp3"
+        },
+        {
+          "number": 30,
+          "full": "/audio/full/T02-Q30.mp3",
+          "questionOnly": "/audio/questions/T02-Q30.mp3"
+        },
+        {
+          "number": 31,
+          "full": "/audio/full/T02-Q31.mp3",
+          "questionOnly": "/audio/questions/T02-Q31.mp3"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "questions": [
+        {
+          "number": 7,
+          "full": "/audio/full/T03-Q07.mp3",
+          "questionOnly": "/audio/questions/T03-Q07.mp3"
+        },
+        {
+          "number": 8,
+          "full": "/audio/full/T03-Q08.mp3",
+          "questionOnly": "/audio/questions/T03-Q08.mp3"
+        },
+        {
+          "number": 9,
+          "full": "/audio/full/T03-Q09.mp3",
+          "questionOnly": "/audio/questions/T03-Q09.mp3"
+        },
+        {
+          "number": 10,
+          "full": "/audio/full/T03-Q10.mp3",
+          "questionOnly": "/audio/questions/T03-Q10.mp3"
+        },
+        {
+          "number": 11,
+          "full": "/audio/full/T03-Q11.mp3",
+          "questionOnly": "/audio/questions/T03-Q11.mp3"
+        },
+        {
+          "number": 12,
+          "full": "/audio/full/T03-Q12.mp3",
+          "questionOnly": "/audio/questions/T03-Q12.mp3"
+        },
+        {
+          "number": 13,
+          "full": "/audio/full/T03-Q13.mp3",
+          "questionOnly": "/audio/questions/T03-Q13.mp3"
+        },
+        {
+          "number": 14,
+          "full": "/audio/full/T03-Q14.mp3",
+          "questionOnly": "/audio/questions/T03-Q14.mp3"
+        },
+        {
+          "number": 15,
+          "full": "/audio/full/T03-Q15.mp3",
+          "questionOnly": "/audio/questions/T03-Q15.mp3"
+        },
+        {
+          "number": 16,
+          "full": "/audio/full/T03-Q16.mp3",
+          "questionOnly": "/audio/questions/T03-Q16.mp3"
+        },
+        {
+          "number": 17,
+          "full": "/audio/full/T03-Q17.mp3",
+          "questionOnly": "/audio/questions/T03-Q17.mp3"
+        },
+        {
+          "number": 18,
+          "full": "/audio/full/T03-Q18.mp3",
+          "questionOnly": "/audio/questions/T03-Q18.mp3"
+        },
+        {
+          "number": 19,
+          "full": "/audio/full/T03-Q19.mp3",
+          "questionOnly": "/audio/questions/T03-Q19.mp3"
+        },
+        {
+          "number": 20,
+          "full": "/audio/full/T03-Q20.mp3",
+          "questionOnly": "/audio/questions/T03-Q20.mp3"
+        },
+        {
+          "number": 21,
+          "full": "/audio/full/T03-Q21.mp3",
+          "questionOnly": "/audio/questions/T03-Q21.mp3"
+        },
+        {
+          "number": 22,
+          "full": "/audio/full/T03-Q22.mp3",
+          "questionOnly": "/audio/questions/T03-Q22.mp3"
+        },
+        {
+          "number": 23,
+          "full": "/audio/full/T03-Q23.mp3",
+          "questionOnly": "/audio/questions/T03-Q23.mp3"
+        },
+        {
+          "number": 24,
+          "full": "/audio/full/T03-Q24.mp3",
+          "questionOnly": "/audio/questions/T03-Q24.mp3"
+        },
+        {
+          "number": 25,
+          "full": "/audio/full/T03-Q25.mp3",
+          "questionOnly": "/audio/questions/T03-Q25.mp3"
+        },
+        {
+          "number": 26,
+          "full": "/audio/full/T03-Q26.mp3",
+          "questionOnly": "/audio/questions/T03-Q26.mp3"
+        },
+        {
+          "number": 27,
+          "full": "/audio/full/T03-Q27.mp3",
+          "questionOnly": "/audio/questions/T03-Q27.mp3"
+        },
+        {
+          "number": 28,
+          "full": "/audio/full/T03-Q28.mp3",
+          "questionOnly": "/audio/questions/T03-Q28.mp3"
+        },
+        {
+          "number": 29,
+          "full": "/audio/full/T03-Q29.mp3",
+          "questionOnly": "/audio/questions/T03-Q29.mp3"
+        },
+        {
+          "number": 30,
+          "full": "/audio/full/T03-Q30.mp3",
+          "questionOnly": "/audio/questions/T03-Q30.mp3"
+        },
+        {
+          "number": 31,
+          "full": "/audio/full/T03-Q31.mp3",
+          "questionOnly": "/audio/questions/T03-Q31.mp3"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "questions": [
+        {
+          "number": 7,
+          "full": "/audio/full/T04-Q07.mp3",
+          "questionOnly": "/audio/questions/T04-Q07.mp3"
+        },
+        {
+          "number": 8,
+          "full": "/audio/full/T04-Q08.mp3",
+          "questionOnly": "/audio/questions/T04-Q08.mp3"
+        },
+        {
+          "number": 9,
+          "full": "/audio/full/T04-Q09.mp3",
+          "questionOnly": "/audio/questions/T04-Q09.mp3"
+        },
+        {
+          "number": 10,
+          "full": "/audio/full/T04-Q10.mp3",
+          "questionOnly": "/audio/questions/T04-Q10.mp3"
+        },
+        {
+          "number": 11,
+          "full": "/audio/full/T04-Q11.mp3",
+          "questionOnly": "/audio/questions/T04-Q11.mp3"
+        },
+        {
+          "number": 12,
+          "full": "/audio/full/T04-Q12.mp3",
+          "questionOnly": "/audio/questions/T04-Q12.mp3"
+        },
+        {
+          "number": 13,
+          "full": "/audio/full/T04-Q13.mp3",
+          "questionOnly": "/audio/questions/T04-Q13.mp3"
+        },
+        {
+          "number": 14,
+          "full": "/audio/full/T04-Q14.mp3",
+          "questionOnly": "/audio/questions/T04-Q14.mp3"
+        },
+        {
+          "number": 15,
+          "full": "/audio/full/T04-Q15.mp3",
+          "questionOnly": "/audio/questions/T04-Q15.mp3"
+        },
+        {
+          "number": 16,
+          "full": "/audio/full/T04-Q16.mp3",
+          "questionOnly": "/audio/questions/T04-Q16.mp3"
+        },
+        {
+          "number": 17,
+          "full": "/audio/full/T04-Q17.mp3",
+          "questionOnly": "/audio/questions/T04-Q17.mp3"
+        },
+        {
+          "number": 18,
+          "full": "/audio/full/T04-Q18.mp3",
+          "questionOnly": "/audio/questions/T04-Q18.mp3"
+        },
+        {
+          "number": 19,
+          "full": "/audio/full/T04-Q19.mp3",
+          "questionOnly": "/audio/questions/T04-Q19.mp3"
+        },
+        {
+          "number": 20,
+          "full": "/audio/full/T04-Q20.mp3",
+          "questionOnly": "/audio/questions/T04-Q20.mp3"
+        },
+        {
+          "number": 21,
+          "full": "/audio/full/T04-Q21.mp3",
+          "questionOnly": "/audio/questions/T04-Q21.mp3"
+        },
+        {
+          "number": 22,
+          "full": "/audio/full/T04-Q22.mp3",
+          "questionOnly": "/audio/questions/T04-Q22.mp3"
+        },
+        {
+          "number": 23,
+          "full": "/audio/full/T04-Q23.mp3",
+          "questionOnly": "/audio/questions/T04-Q23.mp3"
+        },
+        {
+          "number": 24,
+          "full": "/audio/full/T04-Q24.mp3",
+          "questionOnly": "/audio/questions/T04-Q24.mp3"
+        },
+        {
+          "number": 25,
+          "full": "/audio/full/T04-Q25.mp3",
+          "questionOnly": "/audio/questions/T04-Q25.mp3"
+        },
+        {
+          "number": 26,
+          "full": "/audio/full/T04-Q26.mp3",
+          "questionOnly": "/audio/questions/T04-Q26.mp3"
+        },
+        {
+          "number": 27,
+          "full": "/audio/full/T04-Q27.mp3",
+          "questionOnly": "/audio/questions/T04-Q27.mp3"
+        },
+        {
+          "number": 28,
+          "full": "/audio/full/T04-Q28.mp3",
+          "questionOnly": "/audio/questions/T04-Q28.mp3"
+        },
+        {
+          "number": 29,
+          "full": "/audio/full/T04-Q29.mp3",
+          "questionOnly": "/audio/questions/T04-Q29.mp3"
+        },
+        {
+          "number": 30,
+          "full": "/audio/full/T04-Q30.mp3",
+          "questionOnly": "/audio/questions/T04-Q30.mp3"
+        },
+        {
+          "number": 31,
+          "full": "/audio/full/T04-Q31.mp3",
+          "questionOnly": "/audio/questions/T04-Q31.mp3"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "questions": [
+        {
+          "number": 7,
+          "full": "/audio/full/T05-Q07.mp3",
+          "questionOnly": "/audio/questions/T05-Q07.mp3"
+        },
+        {
+          "number": 8,
+          "full": "/audio/full/T05-Q08.mp3",
+          "questionOnly": "/audio/questions/T05-Q08.mp3"
+        },
+        {
+          "number": 9,
+          "full": "/audio/full/T05-Q09.mp3",
+          "questionOnly": "/audio/questions/T05-Q09.mp3"
+        },
+        {
+          "number": 10,
+          "full": "/audio/full/T05-Q10.mp3",
+          "questionOnly": "/audio/questions/T05-Q10.mp3"
+        },
+        {
+          "number": 11,
+          "full": "/audio/full/T05-Q11.mp3",
+          "questionOnly": "/audio/questions/T05-Q11.mp3"
+        },
+        {
+          "number": 12,
+          "full": "/audio/full/T05-Q12.mp3",
+          "questionOnly": "/audio/questions/T05-Q12.mp3"
+        },
+        {
+          "number": 13,
+          "full": "/audio/full/T05-Q13.mp3",
+          "questionOnly": "/audio/questions/T05-Q13.mp3"
+        },
+        {
+          "number": 14,
+          "full": "/audio/full/T05-Q14.mp3",
+          "questionOnly": "/audio/questions/T05-Q14.mp3"
+        },
+        {
+          "number": 15,
+          "full": "/audio/full/T05-Q15.mp3",
+          "questionOnly": "/audio/questions/T05-Q15.mp3"
+        },
+        {
+          "number": 16,
+          "full": "/audio/full/T05-Q16.mp3",
+          "questionOnly": "/audio/questions/T05-Q16.mp3"
+        },
+        {
+          "number": 17,
+          "full": "/audio/full/T05-Q17.mp3",
+          "questionOnly": "/audio/questions/T05-Q17.mp3"
+        },
+        {
+          "number": 18,
+          "full": "/audio/full/T05-Q18.mp3",
+          "questionOnly": "/audio/questions/T05-Q18.mp3"
+        },
+        {
+          "number": 19,
+          "full": "/audio/full/T05-Q19.mp3",
+          "questionOnly": "/audio/questions/T05-Q19.mp3"
+        },
+        {
+          "number": 20,
+          "full": "/audio/full/T05-Q20.mp3",
+          "questionOnly": "/audio/questions/T05-Q20.mp3"
+        },
+        {
+          "number": 21,
+          "full": "/audio/full/T05-Q21.mp3",
+          "questionOnly": "/audio/questions/T05-Q21.mp3"
+        },
+        {
+          "number": 22,
+          "full": "/audio/full/T05-Q22.mp3",
+          "questionOnly": "/audio/questions/T05-Q22.mp3"
+        },
+        {
+          "number": 23,
+          "full": "/audio/full/T05-Q23.mp3",
+          "questionOnly": "/audio/questions/T05-Q23.mp3"
+        },
+        {
+          "number": 24,
+          "full": "/audio/full/T05-Q24.mp3",
+          "questionOnly": "/audio/questions/T05-Q24.mp3"
+        },
+        {
+          "number": 25,
+          "full": "/audio/full/T05-Q25.mp3",
+          "questionOnly": "/audio/questions/T05-Q25.mp3"
+        },
+        {
+          "number": 26,
+          "full": "/audio/full/T05-Q26.mp3",
+          "questionOnly": "/audio/questions/T05-Q26.mp3"
+        },
+        {
+          "number": 27,
+          "full": "/audio/full/T05-Q27.mp3",
+          "questionOnly": "/audio/questions/T05-Q27.mp3"
+        },
+        {
+          "number": 28,
+          "full": "/audio/full/T05-Q28.mp3",
+          "questionOnly": "/audio/questions/T05-Q28.mp3"
+        },
+        {
+          "number": 29,
+          "full": "/audio/full/T05-Q29.mp3",
+          "questionOnly": "/audio/questions/T05-Q29.mp3"
+        },
+        {
+          "number": 30,
+          "full": "/audio/full/T05-Q30.mp3",
+          "questionOnly": "/audio/questions/T05-Q30.mp3"
+        },
+        {
+          "number": 31,
+          "full": "/audio/full/T05-Q31.mp3",
+          "questionOnly": "/audio/questions/T05-Q31.mp3"
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "WHO",
+      "label": "Who \u2014 Person",
+      "group": "WH",
+      "suggest": [
+        "WHOSE",
+        "WHAT",
+        "WHICH",
+        "WHERE",
+        "WHEN"
+      ]
+    },
+    {
+      "id": "WHAT",
+      "label": "What \u2014 Information / Thing",
+      "group": "WH",
+      "suggest": [
+        "WHICH",
+        "WHO",
+        "WHAT_KIND",
+        "HOW",
+        "WHY"
+      ]
+    },
+    {
+      "id": "WHERE",
+      "label": "Where \u2014 Location",
+      "group": "WH",
+      "suggest": [
+        "WHEN",
+        "WHICH",
+        "WHO",
+        "HOW_FAR"
+      ]
+    },
+    {
+      "id": "WHEN",
+      "label": "When \u2014 Time",
+      "group": "WH",
+      "suggest": [
+        "WHERE",
+        "WHAT_TIME",
+        "HOW_SOON",
+        "HOW_LONG"
+      ]
+    },
+    {
+      "id": "WHY",
+      "label": "Why \u2014 Reason",
+      "group": "WH",
+      "suggest": [
+        "HOW",
+        "WHAT_FOR",
+        "WHEN",
+        "WHAT"
+      ]
+    },
+    {
+      "id": "WHICH",
+      "label": "Which \u2014 Choice",
+      "group": "WH",
+      "suggest": [
+        "WHAT",
+        "WHO",
+        "WHERE",
+        "ALTERNATIVE"
+      ]
+    },
+    {
+      "id": "WHOSE",
+      "label": "Whose \u2014 Possession",
+      "group": "WH",
+      "suggest": [
+        "WHO",
+        "WHICH",
+        "WHAT"
+      ]
+    },
+    {
+      "id": "HOW",
+      "label": "How \u2014 Manner / Method",
+      "group": "WH",
+      "suggest": [
+        "WHY",
+        "HOW_LONG",
+        "HOW_MUCH",
+        "WHAT"
+      ]
+    },
+    {
+      "id": "HOW_MANY",
+      "label": "How many \u2014 Quantity (countable)",
+      "group": "WH",
+      "suggest": [
+        "HOW_MUCH",
+        "HOW_LONG",
+        "HOW_OFTEN"
+      ]
+    },
+    {
+      "id": "HOW_MUCH",
+      "label": "How much \u2014 Price / Amount",
+      "group": "WH",
+      "suggest": [
+        "HOW_MANY",
+        "HOW_LONG",
+        "WHAT"
+      ]
+    },
+    {
+      "id": "HOW_LONG",
+      "label": "How long \u2014 Duration / Length",
+      "group": "WH",
+      "suggest": [
+        "HOW_SOON",
+        "WHEN",
+        "HOW_FAR",
+        "HOW_OFTEN"
+      ]
+    },
+    {
+      "id": "HOW_OFTEN",
+      "label": "How often \u2014 Frequency",
+      "group": "WH",
+      "suggest": [
+        "HOW_LONG",
+        "WHEN",
+        "HOW_SOON"
+      ]
+    },
+    {
+      "id": "HOW_FAR",
+      "label": "How far \u2014 Distance",
+      "group": "WH",
+      "suggest": [
+        "HOW_LONG",
+        "WHERE",
+        "HOW_SOON"
+      ]
+    },
+    {
+      "id": "HOW_SOON",
+      "label": "How soon \u2014 Time until",
+      "group": "WH",
+      "suggest": [
+        "WHEN",
+        "HOW_LONG",
+        "HOW_OFTEN"
+      ]
+    },
+    {
+      "id": "WHAT_TIME",
+      "label": "What time \u2014 Exact time",
+      "group": "WH",
+      "suggest": [
+        "WHEN",
+        "HOW_LONG",
+        "HOW_SOON"
+      ]
+    },
+    {
+      "id": "WHAT_KIND",
+      "label": "What kind/type \u2014 Category",
+      "group": "WH",
+      "suggest": [
+        "WHAT",
+        "WHICH",
+        "HOW"
+      ]
+    },
+    {
+      "id": "WHAT_FOR",
+      "label": "What ... for \u2014 Purpose",
+      "group": "WH",
+      "suggest": [
+        "WHY",
+        "WHAT",
+        "HOW"
+      ]
+    },
+    {
+      "id": "YES_NO",
+      "label": "Yes/No Question",
+      "group": "Form",
+      "suggest": [
+        "NEGATIVE",
+        "TAG",
+        "ALTERNATIVE"
+      ]
+    },
+    {
+      "id": "NEGATIVE",
+      "label": "Negative Question",
+      "group": "Form",
+      "suggest": [
+        "YES_NO",
+        "TAG",
+        "REQUEST"
+      ]
+    },
+    {
+      "id": "TAG",
+      "label": "Tag Question",
+      "group": "Form",
+      "suggest": [
+        "NEGATIVE",
+        "YES_NO",
+        "STATEMENT"
+      ]
+    },
+    {
+      "id": "ALTERNATIVE",
+      "label": "Alternative / Choice Question",
+      "group": "Form",
+      "suggest": [
+        "WHICH",
+        "YES_NO",
+        "OFFER"
+      ]
+    },
+    {
+      "id": "EMBEDDED",
+      "label": "Embedded / Indirect Question",
+      "group": "Form",
+      "suggest": [
+        "REQUEST",
+        "YES_NO",
+        "WHAT"
+      ]
+    },
+    {
+      "id": "REQUEST",
+      "label": "Request",
+      "group": "Function",
+      "suggest": [
+        "OFFER",
+        "PERMISSION",
+        "SUGGESTION",
+        "COMMAND"
+      ]
+    },
+    {
+      "id": "SUGGESTION",
+      "label": "Suggestion",
+      "group": "Function",
+      "suggest": [
+        "OFFER",
+        "REQUEST",
+        "ADVICE"
+      ]
+    },
+    {
+      "id": "OFFER",
+      "label": "Offer",
+      "group": "Function",
+      "suggest": [
+        "INVITATION",
+        "REQUEST",
+        "SUGGESTION"
+      ]
+    },
+    {
+      "id": "INVITATION",
+      "label": "Invitation",
+      "group": "Function",
+      "suggest": [
+        "OFFER",
+        "SUGGESTION",
+        "REQUEST"
+      ]
+    },
+    {
+      "id": "PERMISSION",
+      "label": "Asking for Permission",
+      "group": "Function",
+      "suggest": [
+        "REQUEST",
+        "OFFER",
+        "YES_NO"
+      ]
+    },
+    {
+      "id": "OPINION",
+      "label": "Asking for Opinions",
+      "group": "Function",
+      "suggest": [
+        "ADVICE",
+        "WHAT",
+        "SUGGESTION"
+      ]
+    },
+    {
+      "id": "ADVICE",
+      "label": "Asking for Advice",
+      "group": "Function",
+      "suggest": [
+        "OPINION",
+        "SUGGESTION",
+        "YES_NO"
+      ]
+    },
+    {
+      "id": "STATEMENT",
+      "label": "Statement",
+      "group": "Function",
+      "suggest": [
+        "COMMAND",
+        "TAG",
+        "YES_NO"
+      ]
+    },
+    {
+      "id": "COMMAND",
+      "label": "Instruction / Command",
+      "group": "Function",
+      "suggest": [
+        "REQUEST",
+        "STATEMENT",
+        "SUGGESTION"
+      ]
+    }
+  ]
+}
