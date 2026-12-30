@@ -1,0 +1,9 @@
+{
+  "name": "toeic-part2-listen-identify-respond",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build":"node build.mjs"},
+  "dependencies": {"@netlify/blobs":"^9.0.0"},
+  "engines": {"node":">=20"}
+}
